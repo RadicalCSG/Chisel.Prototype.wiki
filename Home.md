@@ -10,10 +10,14 @@ Notes:
 - CSG algorithm is still under development
 - It is *not yet* ready for production, but please feel free to try it out, or better yet, help out!
 
+Planned Features:
+* Double sided surfaces [#226]
+* Normal smoothing [#184](https://github.com/RadicalCSG/Chisel.Prototype/issues/184)
+* Hotspot mapping [#173](https://github.com/RadicalCSG/Chisel.Prototype/issues/173)
+
 Known issues:
 * There are some cases where overlapping surfaces create overlapping polygons
 * There are some cases where triangulation fails
-* Normal smoothing is not yet implemented
 
 If you find any failure cases, if possible please provide us with a reproducible scene so we can more easily fix it!
 
