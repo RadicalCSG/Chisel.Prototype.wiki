@@ -10,7 +10,7 @@ Notes:
 - CSG algorithm is still under development
 - It is *not yet* ready for production, but please feel free to try it out, or better yet, help out!
 
-Features
+Features (incomplete)
 * [Constructive Solid Geometry Algorithm](http://www.youtube.com/watch?v=Iqmg4gblreo) that generates geometry in real-time
 * Add and remove geometry to your level using CSG allows for fluid, interactive, non destructive workflows
 * Higher level "generators" that create more complicated geometry to perform CSG with, while retaining context of what it is you're creating (if you create stairs, these will remain stairs that you can edit and tweak)
@@ -20,7 +20,7 @@ Features
 * Precise snapping to surfaces, edges, vertices and grid lines
 * Rotatable & movable grid
 
-Planned Features (in random order):
+Planned Features (incomplete, and in random order):
 * [Node Based Generators](https://github.com/RadicalCSG/Chisel.Prototype/issues/94) for easy procedural content generation
 * [Debug Visualizations](https://github.com/RadicalCSG/Chisel.Prototype/issues/118) to see shadow only surfaces, collider surfaces etc.
 * [Double sided surfaces](https://github.com/RadicalCSG/Chisel.Prototype/issues/226)
