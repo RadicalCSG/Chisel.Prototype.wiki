@@ -1,4 +1,4 @@
-Chisel is an extension for **Unity** that allows for _rapid_, iterative, **non destructive** level editing!
+Chisel is an extension for **[Unity](https://unity.com/)** that allows for _rapid_, iterative, **non destructive** level editing!
 
 * [Click here for information on how to get started](GettingStarted.md)
 * Want to help out? [We have some good first issues here](https://github.com/RadicalCSG/Chisel.Prototype/labels/good%20first%20issue)
