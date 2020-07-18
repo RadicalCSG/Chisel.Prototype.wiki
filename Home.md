@@ -11,7 +11,7 @@ Notes:
 - It is *not yet* ready for production, but please feel free to try it out, or better yet, help out!
 
 Planned Features:
-* Double sided surfaces [#226]
+* Double sided surfaces [#226](https://github.com/RadicalCSG/Chisel.Prototype/issues/226)
 * Normal smoothing [#184](https://github.com/RadicalCSG/Chisel.Prototype/issues/184)
 * Hotspot mapping [#173](https://github.com/RadicalCSG/Chisel.Prototype/issues/173)
 
