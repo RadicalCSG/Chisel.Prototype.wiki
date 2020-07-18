@@ -10,12 +10,12 @@ Notes:
 - CSG algorithm is still under development
 - It is *not yet* ready for production, but please feel free to try it out, or better yet, help out!
 
----
-
 Known issues:
-* There are some cases where triangulation fails, possibly related to previous vertex merging issue
-  (please collect failure cases so we can later verify we fixed them)
+* There are some cases where overlapping surfaces create overlapping polygons
+* There are some cases where triangulation fails
 * Normal smoothing is not yet implemented
+
+If you find any failure cases, if possible please provide us with a reproducible scene so we can more easily fix it!
 
 Packages overview:
 * `com.chisel.core` Low-level API and functionality (based on DOTS technology)
