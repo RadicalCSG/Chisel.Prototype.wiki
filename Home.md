@@ -18,8 +18,7 @@ Planned Features (in random order):
 * [Clip Tool](https://github.com/RadicalCSG/Chisel.Prototype/issues/15)
 * [Subtractive Workflow](https://github.com/RadicalCSG/Chisel.Prototype/issues/14)
 * [Extrusion from existing surface](https://github.com/RadicalCSG/Chisel.Prototype/issues/19)
-* Sub-Models
-* 
+* [Sub-Models](https://github.com/RadicalCSG/Chisel.Prototype/issues/259)
 
 Known issues:
 * [Extrusion generator is glitchy due to problems with convex decomposition code](https://github.com/RadicalCSG/Chisel.Prototype/issues/255)
