@@ -22,7 +22,7 @@ Features
 
 Planned Features (in random order):
 * [Node Based Generators](https://github.com/RadicalCSG/Chisel.Prototype/issues/94) for easy procedural content generation
-* [Debug Visualizations](https://github.com/RadicalCSG/Chisel.Prototype/issues/118)
+* [Debug Visualizations](https://github.com/RadicalCSG/Chisel.Prototype/issues/118) to see shadow only surfaces, collider surfaces etc.
 * [Double sided surfaces](https://github.com/RadicalCSG/Chisel.Prototype/issues/226)
 * [Normal smoothing](https://github.com/RadicalCSG/Chisel.Prototype/issues/184)
 * [Hotspot mapping](https://github.com/RadicalCSG/Chisel.Prototype/issues/173)
