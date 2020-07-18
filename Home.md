@@ -17,11 +17,14 @@ Planned Features (in random order):
 * [Hotspot mapping](https://github.com/RadicalCSG/Chisel.Prototype/issues/173)
 * [Clip Tool](https://github.com/RadicalCSG/Chisel.Prototype/issues/15)
 * [Subtractive Workflow](https://github.com/RadicalCSG/Chisel.Prototype/issues/14)
-* [Extrusion from existing surface](#19)
+* [Extrusion from existing surface](https://github.com/RadicalCSG/Chisel.Prototype/issues/19)
+* Sub-Models
+* 
 
 Known issues:
-* There are some cases where overlapping surfaces create overlapping polygons
-* There are some cases where triangulation fails
+* [Extrusion generator is glitchy due to problems with convex decomposition code](https://github.com/RadicalCSG/Chisel.Prototype/issues/255)
+* [There are some cases where triangulation fails](https://github.com/RadicalCSG/Chisel.Prototype/issues/187)
+* There are some cases where overlapping surfaces create overlapping polygon
 
 If you find any failure cases, if possible please provide us with a reproducible scene so we can more easily fix it!
 
