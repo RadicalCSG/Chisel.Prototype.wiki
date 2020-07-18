@@ -6,6 +6,7 @@ In Chisel you build your level using generators, brushes, models and operations.
 At the root of your hierarchy you have the Chisel Model:
 
 <span style="float:left;padding-right:8">![Model](Documentation/Images/hierarchy_model.png)</span>
+
 The model represents all the meshes which are generated from the building blocks 
 that you use to create your level, it'll create and manage MeshRenderers and 
 MeshColliders and set the generated meshes on them.
