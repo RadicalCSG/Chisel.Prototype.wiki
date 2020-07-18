@@ -1,6 +1,6 @@
 Chisel is an extension for **[Unity](https://unity.com/)** that allows for _rapid_, iterative, **non destructive** level editing!
 
-* [Click here for information on how to get started](GettingStarted.md)
+* [[Click here for information on how to get started|Getting Started]]
 * Want to help out? [We have some good first issues here](https://github.com/RadicalCSG/Chisel.Prototype/labels/good%20first%20issue)
 * If you have questions be sure to ask in the discord! **[Click here for to join the official Discord server!](https://discord.gg/zttNkPQ)**
 
