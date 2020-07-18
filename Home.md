@@ -8,7 +8,7 @@ Notes:
 - Chisel requires Unity 2020.2a17 or newer
 - UX is still under development
 - CSG algorithm is still under development
-- It is *not yet* ready for production, but please feel free to try it out!
+- It is *not yet* ready for production, but please feel free to try it out, or better yet, help out!
 
 ---
 
