@@ -21,7 +21,7 @@ Features (incomplete)
 * Rotatable & movable grid
 
 Planned Features (incomplete, and in random order):
-* [Debug Visualizations](https://github.com/RadicalCSG/Chisel.Prototype/issues/118) to see shadow only surfaces, collider surfaces etc.
+* [Debug Visualizations](https://github.com/RadicalCSG/Chisel.Prototype/issues/118) to see shadow only surfaces, collider surfaces etc. (partially implemented)
 * [Double sided surfaces](https://github.com/RadicalCSG/Chisel.Prototype/issues/226)
 * [Extrusion from existing surface](https://github.com/RadicalCSG/Chisel.Prototype/issues/19)
 * [Subtractive Workflow](https://github.com/RadicalCSG/Chisel.Prototype/issues/14)
